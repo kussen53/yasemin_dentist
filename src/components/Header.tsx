@@ -67,7 +67,7 @@ export default function Header() {
         <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
           <Link href="/" className="flex flex-col group">
             <span className="font-heading font-bold text-2xl md:text-3xl text-primary leading-none group-hover:text-accent transition-colors">
-              Dt. Yasemin Ulusan Soyman
+              Dr. Yasemin Ulusan Soyman
             </span>
             <span className="text-xs md:text-sm text-secondary/70 mt-1 uppercase tracking-widest font-medium">
               Ağız ve Diş Sağlığı Polikliniği

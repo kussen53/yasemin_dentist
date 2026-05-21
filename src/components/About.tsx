@@ -24,7 +24,7 @@ export default function About() {
             
             <div className="space-y-6 text-secondary/80 font-light text-lg leading-relaxed mb-8">
               <p>
-                Diş hekimliğini sadece tıbbi bir süreç değil, kişiye özel bir sanat formu olarak görüyoruz. Dt. Yasemin Ulusan Soyman liderliğindeki uzman kadromuzla, modern diş hekimliğinin tüm olanaklarını huzurlu ve steril bir atmosferde sizlere sunuyoruz.
+                Diş hekimliğini sadece tıbbi bir süreç değil, kişiye özel bir sanat formu olarak görüyoruz. Dr. Yasemin Ulusan Soyman liderliğindeki uzman kadromuzla, modern diş hekimliğinin tüm olanaklarını huzurlu ve steril bir atmosferde sizlere sunuyoruz.
               </p>
               <p>
                 Bizim için her misafirimiz benzersizdir; bu yüzden standart prosedürler yerine, sadece size özel tasarlanmış tedavi protokolleri uyguluyoruz. Sağlığınızı uluslararası standartlarda korurken, estetik beklentilerinizi dijital iş akışımızla en üst düzeyde karşılıyoruz.
@@ -46,13 +46,13 @@ export default function About() {
                 <div className="w-12 h-12 rounded-full border-2 border-accent p-1">
                   <Image 
                     src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=150&auto=format&fit=crop" 
-                    alt="Dt. Yasemin Ulusan Soyman" 
+                    alt="Dr. Yasemin Ulusan Soyman" 
                     width={40} height={40} 
                     className="rounded-full object-cover w-full h-full"
                   />
                 </div>
                 <div>
-                  <p className="font-bold text-primary text-sm leading-tight">Dt. Yasemin Ulusan Soyman</p>
+                  <p className="font-bold text-primary text-sm leading-tight">Dr. Yasemin Ulusan Soyman</p>
                   <p className="text-secondary/60 text-xs">Kurucu Diş Hekimi</p>
                 </div>
               </div>
@@ -71,7 +71,7 @@ export default function About() {
             <div className="relative h-full w-full rounded-[2.5rem] overflow-hidden shadow-depth-2">
               <Image
                 src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1000&auto=format&fit=crop"
-                alt="Dt. Yasemin Ulusan Soyman"
+                alt="Dr. Yasemin Ulusan Soyman"
                 fill
                 className="object-cover relative z-10"
               />
